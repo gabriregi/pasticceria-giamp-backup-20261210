@@ -1,0 +1,41 @@
+# Components
+
+- **DemoPage** — `app\demo\page.tsx`
+- **RootLayout** — `app\layout.tsx`
+- **HomePage** — `app\page.tsx`
+- **StaffPage** — `app\staff\page.tsx`
+- **QrPage** — `app\staff\qr\page.tsx`
+- **TablePage** — props: params, searchParams — `app\table\[tableId]\page.tsx`
+- **Brand** — props: size, tone, subtitle — `components\Brand.tsx`
+- **CartDrawer** [client] — props: tableId, lines, unavailable, note, onNoteChange, onQty, onRemoveUnavailable, onSubmit, submitting, blockedReason — `components\customer\CartDrawer.tsx`
+- **CategoryTabs** [client] — props: categories, active, onSelect — `components\customer\CategoryTabs.tsx`
+- **CoffeeCustomizer** [client] — props: item, available, onConfirm — `components\customer\CoffeeCustomizer.tsx`
+- **PillGroup** [client] — props: label, options, value, onChange, hint, format — `components\customer\controls.tsx`
+- **QtyStepper** [client] — props: value, onChange, min, max, size, label — `components\customer\controls.tsx`
+- **CustomerApp** [client] — props: tableId, orderingBlocked — `components\customer\CustomerApp.tsx`
+- **GelatoBuilder** [client] — props: initialItem, isAvailable, onConfirm — `components\customer\GelatoBuilder.tsx`
+- **MenuItemCard** [client] — props: item, available, flash, qtyInCart, left, allergensUnknown, onAdd — `components\customer\MenuItemCard.tsx`
+- **OrderStatusView** [client] — props: order, justSent, waitMin, onClose, onCancel — `components\customer\OrderStatusView.tsx`
+- **OrderTracker** [client] — props: status, compact — `components\customer\OrderTracker.tsx`
+- **TableShell** [client] — props: table, urlKey — `components\customer\TableShell.tsx`
+- **DemoLauncher** [client] — `components\landing\DemoLauncher.tsx`
+- **ModeSwitcher** [client] — props: className — `components\ModeSwitcher.tsx`
+- **RegisterSW** [client] — `components\RegisterSW.tsx`
+- **ChalkArrow** — props: direction, className — `components\site\Chalk.tsx`
+- **ChalkUnderline** — props: className — `components\site\Chalk.tsx`
+- **Eyebrow** — props: className — `components\site\Chalk.tsx`
+- **ShopHome** — `components\site\ShopHome.tsx`
+- **AvailabilityPanel** [client] — props: menu, flavors, stock, isAvailable, flashIds, onToggle, onSetStock, onResetMorning — `components\staff\AvailabilityPanel.tsx`
+- **ClosurePanel** [client] — props: state, demo, onClose, onCloseDay, onResetDemo — `components\staff\ClosurePanel.tsx`
+- **FlavorManager** [client] — `components\staff\FlavorManager.tsx`
+- **MenuEditorPanel** [client] — props: menu, onEdit, onAdd, onRemove — `components\staff\MenuEditorPanel.tsx`
+- **OrdersPanel** [client] — props: orders, calls, splits, highlightIds, onAdvance, onSetStatus, onArchive, onUnarchive, onSetPaid, onCancel — `components\staff\OrdersPanel.tsx`
+- **QrSheet** [client] — `components\staff\QrSheet.tsx`
+- **ReportPanel** [client] — props: closures, onClose — `components\staff\ReportPanel.tsx`
+- **SplitBillDialog** [client] — props: tableId, onClose — `components\staff\SplitBillDialog.tsx`
+- **StaffDashboard** [client] — props: demo, onLogout — `components\staff\StaffDashboard.tsx`
+- **StaffGate** [client] — `components\staff\StaffGate.tsx`
+- **BottomSheet** [client] — props: open, onClose, label, footer, hideClose — `components\ui\BottomSheet.tsx`
+- **ToastStack** [client] — props: toasts, onDismiss, className — `components\ui\Toasts.tsx`
+- **ShopProvider** [client] — props: scope — `context\ShopContext.tsx`
+- **LangProvider** [client] — `lib\i18n.tsx`

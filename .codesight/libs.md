@@ -1,0 +1,68 @@
+# Libraries
+
+- `data\allergens.ts`
+  - function allergenLabel
+  - const ALLERGENS: { id: string; it: string; en: string }[]
+  - const ALLERGEN_IDS
+- `data\menuData.ts`
+  - function getItem
+  - function getFlavor
+  - const CATEGORIES: Category[]
+  - const MENU_ITEMS: MenuItem[]
+  - const GELATO_FLAVORS: GelatoFlavor[]
+  - const STAFF_GROUPS: { id: StaffGroupId; label: string; hint: string }[]
+  - _...6 more_
+- `data\menuEn.ts`
+  - function optionLabel
+  - function itemName
+  - function itemDescription
+  - function itemTag
+  - type Lang
+  - const ITEM_EN: Record<string, { name: string; description: string; tag?: string }>
+  - _...2 more_
+- `lib\chime.ts` — function unlockAudio: () => void, function playChime: () => void
+- `lib\commands.ts`
+  - function sanitizeEdit: (raw) => MenuEdit | null
+  - function evaluateCommand: (state, raw, ctx) => CommandOutcome
+  - interface WireLine
+  - interface CommandContext
+  - type Command
+  - type FailReason
+  - _...4 more_
+- `lib\format.ts`
+  - function formatTime: (ts) => void
+  - function timeAgo: (ts, now) => void
+  - function describeOptions: (line, lang) => string[]
+  - function makeId: (prefix) => void
+  - function formatEuro
+  - function statusLabel
+  - _...5 more_
+- `lib\print.ts` — function printOrder: (order) => void
+- `lib\report.ts`
+  - function zonedMidnight: (year, month, day, tz) => void
+  - function zonedDateKey: (ts, tz) => void
+  - function resolvePeriod: (kind, opts) => Period | null
+  - function lineDetails: (options) => void
+  - function buildDetailedReport: (input) => DetailedReport
+  - function fmtDate
+  - _...10 more_
+- `lib\server\auth.ts`
+  - function tableKeyOk: (secret, tableId, key?) => void
+  - function pinOk: (pin) => void
+  - function makeStaffCookie: (secret, secure) => void
+  - function isStaffRequest: (req, secret) => void
+  - function pinThrottle: (ip) => void
+  - function tableKey
+  - _...3 more_
+- `lib\server\reportArchive.ts` — function saveClosureSnapshot: (closure, allOrders, allCalls) => void, function collectHistory: (live, from, to) => void
+- `lib\server\reportExcel.ts` — function buildReportWorkbook: (r) => Promise<Buffer>
+- `lib\server\store.ts` — function getStore: () => Store
+- `lib\server\viewer.ts` — function viewerFor: (req, table?, key?) => Viewer, const noStore
+- `lib\shop.ts`
+  - function applyEdit: (item, edit) => MenuItem
+  - function buildMenu: (state, "menuEdits" | "customItems">) => MenuItem[]
+  - function unitPriceFor: (item, options) => void
+  - function effectiveAvailability: (state, "availability" | "stock">) => Record<string, boolean>
+  - function lineIsAvailable: (availability, boolean>, line, "itemId" | "options">) => void
+  - function paidValue: (o) => number
+  - _...19 more_
